@@ -2,6 +2,8 @@
 
 ICS 485 (Machine Learning) course project, KFUPM, fall 2025 (term 251). This repository holds Omar Abdalla's copy of the notebooks.
 
+The course's project description is in [`docs/project-handout.pdf`](docs/project-handout.pdf).
+
 The course ran a private Kaggle competition on an anonymised tabular dataset: eleven features (`f1` to `f11`, one of them categorical, three with missing values) and a binary label, `circle` or `square`, with `circle` the minority class. Submissions were scored by F1 on the minority class.
 
 ## Part A: the full workflow ([`part_a_modelling.ipynb`](part_a_modelling.ipynb))
